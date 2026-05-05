@@ -1,0 +1,45 @@
+@keyframes header-animatuon{
+    0%{content: "|";}
+    3%{content: "D|";}
+    5%{content: "De|";}
+    7%{content: "Dev|";}
+    10%{content: "Deve|";}
+    13%{content: "Devel|";}
+    15%{content: "Devel|";}
+    17%{content: "Develo|";}
+    20%{content: "Develop|";}
+    23%{content: "Developm|";}
+    25%{content: "Developme|";}
+    27%{content: "Developmen|";}
+    30%{content: "Development|";}
+    33%{content: "Developmen|";}
+    35%{content: "Developme|";}
+    37%{content: "Developm|";}
+    40%{content: "Develop|";}
+    43%{content: "Develo|";}
+    45%{content: "Devel|";}
+    47%{content: "Deve|";}
+    50%{content: "Dev|";}
+    53%{content: "De|";}
+    55%{content: "Des|";}
+    57%{content: "Desi|";}
+    60%{content: "Desig|";}
+    63%{content: "Design|";}
+    65%{content: "Designe|";}
+    67%{content: "Designer|";}
+    70%{content: "Designe|";}
+    73%{content: "Design|";}
+    75%{content: "Desig|";}
+    77%{content: "Desi|";}
+    79%{content: "De|";}
+    81%{content: "La|";}
+    83%{content: "Larr|";}
+    85%{content: "Larry|";}
+    87%{content: "Larry Da|";}
+    89%{content: "Larry Dani|";}
+    92%{content: "Larry Daniels|";}
+    94%{content: "Larry Dani|";}
+    96%{content: "Larry|";}
+    98%{content: "La|";}
+    100%{content: "D|";}
+}
