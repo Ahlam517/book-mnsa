@@ -1,0 +1,599 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>منصة الابداع السعودي للكتاب</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Amatic+SC:wght@400;700&family=Cairo:wght@200..1000&family=Noto+Kufi+Arabic:wght@100..900&family=Noto+Sans+Arabic:wdth,wght@87.4,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="icon" href="./imgs/logo.svg" />
+
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="bg-white">
+    <nav class="navbar navbar-expand-lg bg-white position-sticky top-0 shadow">
+      <div class="container">
+        <div class="logo w-md-25 w-sm-75">
+          <img src="./imgs/logo.svg" class="w-25 w-sm-75 img-fluid" alt="" />
+        </div>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"> </span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="./index.html"
+                >الرئيسية</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./creative.html">الإبداع والمحتوى </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./books.html">الكتاب و الشعراء</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./history.html">التاريخ</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">تواصل معنا </a>
+            </li>
+          </ul>
+
+          <a
+            class="navbar-brand style d-flex justify-content-center align-items-center position-relative"
+            href="#"
+          >
+            تسجيل الدخول
+            <i
+              class="fa-solid fa-arrow-left-long d-flex justify-content-center align-items-center p-2"
+            >
+            </i>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="d-flex flex-column gap-5">
+      <section class="hero-section">
+        <div class="container-fluid">
+          <div id="carouselExampleIndicators" class="carousel slide">
+            <div class="carousel-indicators">
+              <button
+                type="button"
+                data-bs-target="#carouselExampleIndicators"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="Slide 1"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#carouselExampleIndicators"
+                data-bs-slide-to="1"
+                aria-label="Slide 2"
+              ></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div
+                  class="content d-flex justify-content-center align-items-center text-white flex-column text-center w-md-50 w-sm-75 m-auto h-100"
+                >
+                  <h2 class="mb-4">
+                    اكتشف مجتمعًا حيث يتلاقى الإبداع مع التنوع
+                  </h2>
+                  <p>
+                    رحلة استكشاف بين عوالم بلا حدود، حيث نحتفل بلغة الشعر وتراقص
+                    فنون التعبير البصري. اكتشف مدى جمال الإبداع في هذه الرحلة
+                    الفنية الملهمة.
+                  </p>
+                </div>
+              </div>
+              <div class="carousel-item position-relative video-item">
+                <video
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  class="bg-video position-absolute w-100 h-100"
+                >
+                  <source src="./imgs/video.mp4" type="video/mp4" />
+                </video>
+                <div
+                  class="content d-flex justify-content-center align-items-center text-white flex-column text-center w-md-50 w-sm-75 m-auto h-100 position-relative"
+                >
+                  <h2 class="mb-4">مرحبًا بك في مكان حيث لا حدود للإبداع.</h2>
+                  <p>
+                    استمتع برحلة فنية فريدة، حيث يلتقي الفن بالإبداع والتعبير
+                    بأشكاله المتعددة. اسمح لأفكارك بالتحليق ولوحتك أن تروي قصة
+                    الفن الخاصة بك.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="partners bg-white">
+        <div class="container">
+          <div class="row">
+            <div
+              class="col-lg-3 col-md-6 d-flex justify-content-center align-items-center"
+            >
+              <h4>بالتعاون مع :</h4>
+            </div>
+            <div class="col-lg-3 col-md-6">
+              <img
+                src="./imgs/jada-university.svg"
+                class="img-fluid p-5"
+                alt="partner
+            "
+              />
+            </div>
+            <div class="col-lg-3 col-md-6">
+              <img
+                src="./imgs/logo_dark.webp"
+                class="img-fluid p-5"
+                alt="partner
+            "
+              />
+            </div>
+            <div class="col-lg-3 col-md-6">
+              <img
+                src="./imgs/logo.svg"
+                class="img-fluid p-5"
+                alt="partner
+            "
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mnsa bg-light py-5">
+        <div class="container">
+          <h2 class="fw-bold">ما هى منصة اليوم العالمي للغة العربيه ؟</h2>
+          <p class="py-2 lead">
+            منصة العربية لغة الشعر والأدب تنطلق بطموح لتعزيز الإبداع واستفزاز
+            المواهب العربية في عالم الشعر والأدب والفنون البصرية. تتسم هذه
+            المنصة برؤية تفتح الأبواب أمام تجارب جديدة وتعزز التعبير الفني
+            بأشكاله المختلفة. نحن هنا لنبني جسرًا إلى عالم الإبداع، حيث يتسارع
+            الشعور بالتحفيز والتعلم المستمر.
+          </p>
+          <h3 class="my-4 fw-bold">ركائز المنصة :</h3>
+          <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+              <div class="mnsa-item p-3 bg-white">
+                <i class="fa-solid fa-lightbulb"></i>
+                <h4 class="py-2 fw-semibold">تعزيز الإبداع</h4>
+                <p class="lead">
+                  نهدف إلى تحفيز الإبداع واكتشاف المواهب في مجالات الشعر والأدب
+                  وفنون الرسم والتصوير. نُتيح فرص التعبير عن الذات بأساليب
+                  متنوعة.
+                </p>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="mnsa-item p-3 bg-white">
+                <i class="fa-solid fa-school-flag"></i>
+                <h4 class="py-2 fw-semibold">تشجيع التعلم والمعرفة</h4>
+                <p class="lead">
+                  نقدم محتوى تعليمي غني يسلط الضوء على تاريخ الشعر والأدب
+                  العربي، ويقدم موارد تثقيفية لتطوير المهارات الفنية والثقافية.
+                </p>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="mnsa-item p-3 bg-white">
+                <i class="fa-solid fa-coins"></i>
+                <h4 class="py-2 fw-semibold">توفير فرص المنافسة</h4>
+                <p class="lead">
+                  ننظم مسابقات دورية في مختلف المجالات الفنية لتحفيز المشاركة
+                  الفعّالة وتكريم الإبداع والابتكار.
+                </p>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="mnsa-item p-3 bg-white">
+                <i class="fa-solid fa-hand-holding-hand"></i>
+                <h4 class="py-2 fw-semibold">تكامل المجتمع الإبداعي</h4>
+                <p class="lead">
+                  نقوم ببناء مجتمع يجمع بين عشاق اللغة العربية والفنون، يتشاركون
+                  الخبرات والمشاريع ويعززون التفاعل المثمر.
+                </p>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="mnsa-item p-3 bg-white">
+                <i class="fa-solid fa-leaf"></i>
+                <h4 class="py-2 fw-semibold">تمجيد التراث الثقافي</h4>
+                <p class="lead">
+                  نلتزم بتسليط الضوء على التراث الثقافي العربي، مدعومين
+                  بالمقالات والنماذج الفنية التي تعكس جمالية وتنوع التراث الأدبي
+                  والفني.
+                </p>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="mnsa-item p-3 bg-white">
+                <i class="fa-solid fa-baseball"></i>
+                <h4 class="py-2 fw-semibold">تعزيز الإبداع</h4>
+                <p class="lead">
+                  نهدف إلى تحفيز الإبداع واكتشاف المواهب في مجالات الشعر والأدب
+                  وفنون الرسم والتصوير. نُتيح فرص التعبير عن الذات بأساليب
+                  متنوعة.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="race py-5">
+        <div class="container">
+          <h2 class="fw-bold">المسابقات</h2>
+          <p class="py-3 lead">
+            بمناسبة الاحتفاء باليوم العالمي للغة العربية 2023م تطلق كلية اللغات
+            والترجمة أربع مسابقات ثقافية:
+          </p>
+
+          <div class="row g-4">
+            <div class="col-lg-3 col-md-6 col-sm-12 cont">
+              <div class="box w-100">
+                <div
+                  class="face front poem p-3 text-white d-flex flex-column justify-content-end align-items-start gap-3"
+                >
+                  <h5 class="fw-semibold">مسابقة شاعر/ة الجامعة</h5>
+                  <div class="d-flex gap-5">
+                    <div>
+                      <i class="fa-solid fa-clock"></i>
+                      <span class="text-white"> 7:20 م </span>
+                    </div>
+
+                    <div>
+                      <i class="fa-solid fa-calendar-days"></i>
+                      <span class="text-white"> 12 ديسمبر 2024 </span>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="face back bg-white text-black p-3 d-flex flex-column align-items-between justify-content-between"
+                >
+                  <div class="w-lg-50 w-md-75 d-flex align-items-center g-3">
+                    <h4 class="fw-semibold">بالتعاون مع :</h4>
+                    <img
+                      src="./imgs/jada-university.svg"
+                      alt="partner"
+                      class="p-2"
+                    />
+                    <img src="./imgs/logo.svg" alt="partner" class="p-2" />
+                  </div>
+
+                  <div>
+                    <div class="d-flex align-items-center">
+                      <i class="fa-solid fa-bullseye"></i>
+                      <h4 class="px-4 fw-bold">مسابقة شاعر/ة الجامعة</h4>
+                    </div>
+                    <p class="py-2">
+                      تُعَدُّ مسابقة "شاعر الجامعة" منصة فريدة للطلاب الموهوبين
+                      في مجال الشعر ليبرزوا مواهبهم الأدبية. يُشجع المشاركون على
+                      إبراز قدراتهم الشعرية من خلال كتابة قصائد تعبّر عن
+                      مشاعرهم، وتلقي الضوء على قضايا الحياة اليومية بطريقة فنية.
+                      تُقدِّم المسابقة فرصة للطلاب للتألق في مجال الشعر وبناء
+                      جسور من التواصل الأدبي في محيط الجامعة.
+                    </p>
+                  </div>
+
+                  <div class="d-flex align-items-center gap-3">
+                    <a
+                      class="style d-flex justify-content-center align-items-center position-relative"
+                      href="#"
+                    >
+                      تفاصيل
+                      <i
+                        class="fa-solid fa-arrow-left-long d-flex justify-content-center align-items-center p-2"
+                      >
+                      </i>
+                    </a>
+                    <a
+                      class="style d-flex justify-content-center align-items-center position-relative"
+                      href="#"
+                    >
+                      الاشتراك
+                      <i
+                        class="fa-solid fa-arrow-left-long d-flex justify-content-center align-items-center p-2"
+                      >
+                      </i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 cont">
+              <div class="box w-100">
+                <div
+                  class="face front story p-3 text-white d-flex flex-column justify-content-end align-items-start gap-3"
+                >
+                  <h5 class="fw-semibold">مسابقة شاعر/ة الجامعة</h5>
+                  <div class="d-flex gap-5">
+                    <div>
+                      <i class="fa-solid fa-clock"></i>
+                      <span class="text-white"> 7:20 م </span>
+                    </div>
+
+                    <div>
+                      <i class="fa-solid fa-calendar-days"></i>
+                      <span class="text-white"> 12 ديسمبر 2024 </span>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="face back bg-white text-black p-3 d-flex flex-column align-items-between justify-content-between"
+                >
+                  <div class="w-lg-50 w-md-75 d-flex align-items-center g-3">
+                    <h4 class="fw-semibold">بالتعاون مع :</h4>
+                    <img
+                      src="./imgs/jada-university.svg"
+                      alt="partner"
+                      class="p-2"
+                    />
+                    <img src="./imgs/logo.svg" alt="partner" class="p-2" />
+                  </div>
+
+                  <div>
+                    <div class="d-flex align-items-center">
+                      <i class="fa-solid fa-bullseye"></i>
+                      <h4 class="px-4 fw-bold">مسابقة شاعر/ة الجامعة</h4>
+                    </div>
+                    <p class="py-2">
+                      تُعَدُّ مسابقة "شاعر الجامعة" منصة فريدة للطلاب الموهوبين
+                      في مجال الشعر ليبرزوا مواهبهم الأدبية. يُشجع المشاركون على
+                      إبراز قدراتهم الشعرية من خلال كتابة قصائد تعبّر عن
+                      مشاعرهم، وتلقي الضوء على قضايا الحياة اليومية بطريقة فنية.
+                      تُقدِّم المسابقة فرصة للطلاب للتألق في مجال الشعر وبناء
+                      جسور من التواصل الأدبي في محيط الجامعة.
+                    </p>
+                  </div>
+
+                  <div class="d-flex align-items-center gap-3">
+                    <a
+                      class="style d-flex justify-content-center align-items-center position-relative"
+                      href="#"
+                    >
+                      تفاصيل
+                      <i
+                        class="fa-solid fa-arrow-left-long d-flex justify-content-center align-items-center p-2"
+                      >
+                      </i>
+                    </a>
+                    <a
+                      class="style d-flex justify-content-center align-items-center position-relative"
+                      href="#"
+                    >
+                      الاشتراك
+                      <i
+                        class="fa-solid fa-arrow-left-long d-flex justify-content-center align-items-center p-2"
+                      >
+                      </i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 cont">
+              <div class="box w-100">
+                <div
+                  class="face front words p-3 text-white d-flex flex-column justify-content-end align-items-start gap-3"
+                >
+                  <h5 class="fw-semibold">مسابقة شاعر/ة الجامعة</h5>
+                  <div class="d-flex gap-5">
+                    <div>
+                      <i class="fa-solid fa-clock"></i>
+                      <span class="text-white"> 7:20 م </span>
+                    </div>
+
+                    <div>
+                      <i class="fa-solid fa-calendar-days"></i>
+                      <span class="text-white"> 12 ديسمبر 2024 </span>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="face back bg-white text-black p-3 d-flex flex-column align-items-between justify-content-between"
+                >
+                  <div class="w-lg-50 w-md-75 d-flex align-items-center g-3">
+                    <h4 class="fw-semibold">بالتعاون مع :</h4>
+                    <img
+                      src="./imgs/jada-university.svg"
+                      alt="partner"
+                      class="p-2"
+                    />
+                    <img src="./imgs/logo.svg" alt="partner" class="p-2" />
+                  </div>
+
+                  <div>
+                    <div class="d-flex align-items-center">
+                      <i class="fa-solid fa-bullseye"></i>
+                      <h4 class="px-4 fw-bold">مسابقة شاعر/ة الجامعة</h4>
+                    </div>
+                    <p class="py-2">
+                      تُعَدُّ مسابقة "شاعر الجامعة" منصة فريدة للطلاب الموهوبين
+                      في مجال الشعر ليبرزوا مواهبهم الأدبية. يُشجع المشاركون على
+                      إبراز قدراتهم الشعرية من خلال كتابة قصائد تعبّر عن
+                      مشاعرهم، وتلقي الضوء على قضايا الحياة اليومية بطريقة فنية.
+                      تُقدِّم المسابقة فرصة للطلاب للتألق في مجال الشعر وبناء
+                      جسور من التواصل الأدبي في محيط الجامعة.
+                    </p>
+                  </div>
+
+                  <div class="d-flex align-items-center gap-3">
+                    <a
+                      class="style d-flex justify-content-center align-items-center position-relative"
+                      href="#"
+                    >
+                      تفاصيل
+                      <i
+                        class="fa-solid fa-arrow-left-long d-flex justify-content-center align-items-center p-2"
+                      >
+                      </i>
+                    </a>
+                    <a
+                      class="style d-flex justify-content-center align-items-center position-relative"
+                      href="#"
+                    >
+                      الاشتراك
+                      <i
+                        class="fa-solid fa-arrow-left-long d-flex justify-content-center align-items-center p-2"
+                      >
+                      </i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-12 cont">
+              <div class="box w-100">
+                <div
+                  class="face front font p-3 text-white d-flex flex-column justify-content-end align-items-start gap-3"
+                >
+                  <h5 class="fw-semibold">مسابقة شاعر/ة الجامعة</h5>
+                  <div class="d-flex gap-5">
+                    <div>
+                      <i class="fa-solid fa-clock"></i>
+                      <span class="text-white"> 7:20 م </span>
+                    </div>
+
+                    <div>
+                      <i class="fa-solid fa-calendar-days"></i>
+                      <span class="text-white"> 12 ديسمبر 2024 </span>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="face back bg-white text-black p-3 d-flex flex-column align-items-between justify-content-between"
+                >
+                  <div class="w-lg-50 w-md-75 d-flex align-items-center g-3">
+                    <h4 class="fw-semibold">بالتعاون مع :</h4>
+                    <img
+                      src="./imgs/jada-university.svg"
+                      alt="partner"
+                      class="p-2"
+                    />
+                    <img src="./imgs/logo.svg" alt="partner" class="p-2" />
+                  </div>
+
+                  <div>
+                    <div class="d-flex align-items-center">
+                      <i class="fa-solid fa-bullseye"></i>
+                      <h4 class="px-4 fw-bold">مسابقة شاعر/ة الجامعة</h4>
+                    </div>
+                    <p class="py-2">
+                      تُعَدُّ مسابقة "شاعر الجامعة" منصة فريدة للطلاب الموهوبين
+                      في مجال الشعر ليبرزوا مواهبهم الأدبية. يُشجع المشاركون على
+                      إبراز قدراتهم الشعرية من خلال كتابة قصائد تعبّر عن
+                      مشاعرهم، وتلقي الضوء على قضايا الحياة اليومية بطريقة فنية.
+                      تُقدِّم المسابقة فرصة للطلاب للتألق في مجال الشعر وبناء
+                      جسور من التواصل الأدبي في محيط الجامعة.
+                    </p>
+                  </div>
+
+                  <div class="d-flex align-items-center gap-3">
+                    <a
+                      class="style d-flex justify-content-center align-items-center position-relative"
+                      href="#"
+                    >
+                      تفاصيل
+                      <i
+                        class="fa-solid fa-arrow-left-long d-flex justify-content-center align-items-center p-2"
+                      >
+                      </i>
+                    </a>
+                    <a
+                      class="style d-flex justify-content-center align-items-center position-relative"
+                      href="#"
+                    >
+                      الاشتراك
+                      <i
+                        class="fa-solid fa-arrow-left-long d-flex justify-content-center align-items-center p-2"
+                      >
+                      </i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <<footer class="bg-light mt-5 pb-3">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-2 col-md-4 col-sm-5 py-5">
+            <img src="./imgs/logo.svg" class="w-sm-50 w-lg-100 w-md-50" alt="" />
+          </div>
+
+          <div class="col-lg-7 col-md-8 py-5">
+            <p class="text-black">
+              منصة "العربية لغة الشعر والأدب" هي مجتمع إبداعي يجمع بين عشاق
+              اللغة والفنون. نلتقي هنا لنحتفي بجمال الشعر، ونستكشف أروع فنون
+              الأدب والتعبير البصري. انضم إلينا في هذه الرحلة الثقافية وشارك في
+              تعزيز الهوية العربية من خلال الإبداع.
+            </p>
+            <div
+              class="icons d-flex align-items-center justify-content-start gap-4"
+            >
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-facebook-f"></i>
+              <i class="fa-brands fa-linkedin-in"></i>
+              <i class="fa-brands fa-x-twitter"></i>
+            </div>
+          </div>
+
+          <div class="col-lg-3 px-4 py-5">
+            <h4 class="fw-semibold">روابط مهمة</h4>
+            <ul class="mt-4">
+              <li><a href="">المسابقات</a></li>
+              <li><a href="">الكتاب و المبدعين</a></li>
+              <li><a href="">الابداع و المحتوي</a></li>
+              <li><a href="">الشروط و الاحكام</a></li>
+              <li><a href="">المسابقات</a></li>
+              <li><a href="">الدعم و المساعدة</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="text-black text-center pt-4">
+          © 2023 جميع الحقوق محفوظة لدى
+          <span class="color"> جامعة جدة </span>
+          و
+          <span class="color"> الجمعية العربية السعودية للفنون والثقافة </span>
+        </p>
+      </div>
+    </footer>
+
+    <script src="./js/all.min.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+
+  </body>
+</html>
